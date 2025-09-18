@@ -1,0 +1,7 @@
+text,label
+"I forgot my password, how to reset it?",forgot_password
+"Password incorrect, can't log in",login_failed
+How to see leave balance?,leave_balance_query
+"I can't log in, my password is wrong",login_failed
+Where can I check my remaining leaves?,leave_balance_query
+Forgot my account password,forgot_password
